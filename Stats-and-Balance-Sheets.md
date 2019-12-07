@@ -1,6 +1,6 @@
 As every weapon, ammunition, armor and race stat needs to be rebalanced in order to be compatible with CE:FT, we use a series of standardized formulae. Below are links to online Google Sheets version of our standard calculation spreadsheets.
 
-(Note: These sheets are based on the current stats and balance sheets from the original CE mod, and will contain content exclusive to CE:FT)
+(Note: These sheets are based on the current stats and balance sheets from the original CE mod, but will also contain content exclusive to CE:FT)
 
 ### Guns (Infantry and Turrets)
 
